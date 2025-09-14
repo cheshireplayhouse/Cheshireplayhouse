@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cheshire Playhouse — Whiskers, Waves & Wonder</title>
+  <meta name="description" content="Cheshire Playhouse — sensory toys, cat toys and fish tank accessories with a whimsical Wonderland vibe. Curated picks & Amazon affiliate links." />
+  <meta name="author" content="Cheshire Playhouse" />
+  <meta property="og:title" content="Cheshire Playhouse — Whiskers, Waves & Wonder" />
+  <meta property="og:description" content="Sensory toys, cat toys & fish tank accessories inspired by Alice in Wonderland. Curated picks, honest reviews, Amazon affiliate links." />
+  <meta property="og:image" content="/assets/preview.png" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    /* Simple single-file styling — change colors to match your logo */
+    :root{
+      --bg:#fff8f3;
+      --accent:#5a2b6b; /* deep purple */
+      --accent-2:#d73b7a; /* magenta */
+      --gold:#f0c34a;
+      --muted:#6b5e6b;
+      --card:#fff;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#f6eef6);color:var(--muted);}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;border-bottom:1px solid rgba(90,43,107,0.06);}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;background:radial-gradient(circle at 30% 30%,var(--accent-2),var(--accent));border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:700}
+    h1{margin:0;font-size:18px;color:var(--accent)}
+    nav a{margin-left:14px;color:var(--muted);text-decoration:none}
+    .container{max-width:1100px;margin:28px auto;padding:0 20px}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:22px;align-items:center;margin-bottom:22px}
+    .hero-card{background:linear-gradient(180deg,#fff, #fff6f9);padding:28px;border-radius:12px;box-shadow:0 6px 18px rgba(90,43,107,0.06)}
+    .kicker{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(215,59,122,0.08);color:var(--accent-2);font-weight:600;font-size:12px}
+    p.lead{font-size:15px;color:#4b3b4d;line-height:1.5}
+
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+    .chip{padding:8px 12px;border-radius:999px;background:rgba(90,43,107,0.06);font-weight:600;color:var(--accent)}
+
+    .products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+    .card{background:var(--card);padding:14px;border-radius:12px;border:1px solid rgba(90,43,107,0.04);box-shadow:0 6px 18px rgba(90,43,107,0.03);display:flex;flex-direction:column}
+    .thumb{height:180px;border-radius:8px;background:linear-gradient(180deg,rgba(90,43,107,0.06),rgba(215,59,122,0.03));display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700}
+    .title{font-weight:700;color:var(--accent);margin:12px 0 6px}
+    .desc{font-size:13px;margin:0 0 10px;color:#6b556b}
+    .price{font-weight:700;color:var(--gold);margin-bottom:10px}
+    .btn{display:inline-block;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-secondary{background:transparent;border:2px solid rgba(90,43,107,0.06);color:var(--accent)}
+
+    footer{margin-top:28px;padding:24px 0;border-top:1px solid rgba(90,43,107,0.04);color:#6b556b}
+    .flex{display:flex;gap:12px;align-items:center}
+
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .products-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:560px){
+      .products-grid{grid-template-columns:1fr}
+      header{padding:12px}
+      .logo{width:44px;height:44px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">CP</div>
+      <div>
+        <h1>Cheshire Playhouse</h1>
+        <div style="font-size:12px;color:#9b8aa0">Whiskers • Waves • Wonder</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#cats">Cat Toys</a>
+      <a href="#sensory">Sensory</a>
+      <a href="#fish">Fish & Tanks</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <span class="kicker">Curated Picks</span>
+        <h2 style="margin-top:12px;color:var(--accent)">Find playful & trusted products for pets and play</h2>
+        <p class="lead">Cheshire Playhouse brings together sensory toys, purr-fect cat playthings, and whimsical fish tank accessories. We test, review, and link to the best products on Amazon so you can shop with confidence.</p>
+        <div class="filters">
+          <div class="chip">Sensory Toys</div>
+          <div class="chip">Cat Toys</div>
+          <div class="chip">Aquarium Decor</div>
+          <div class="chip">Gifts Under $30</div>
+        </div>
+        <div style="margin-top:14px">
+          <a class="btn btn-primary" href="#products">Shop Curated Picks</a>
+          <a class="btn btn-secondary" href="#about" style="margin-left:8px">Learn More</a>
+        </div>
+      </div>
+
+      <aside style="padding:0 8px">
+        <div style="background:linear-gradient(180deg,#fff,#fff7f2);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(90,43,107,0.04)">
+          <h3 style="margin:0 0 8px;color:var(--accent)">Affiliate note</h3>
+          <p style="margin:0;font-size:13px;color:#6b556b">Some links on this site are Amazon affiliate links. If you buy through them we may earn a small commission at no extra cost to you. We only recommend products we trust.</p>
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <a class="btn btn-primary" href="#disclosure">Read Disclosure</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="products">
+      <h2 style="color:var(--accent)">Featured — Staff Picks</h2>
+      <div class="products-grid">
+
+        <!-- Product card template: replace ASIN and YOURTAG with real values -->
+        <article class="card">
+          <div class="thumb">Image</div>
+          <div class="title">Interactive Cat Toy — Example</div>
+          <p class="desc">A high-energy feather teaser with durable construction. Great for chasing & exercise.</p>
+          <div class="price">From $12.99</div>
+          <a class="btn btn-primary" href="https://www.amazon.com/dp/ASIN/?tag=YOURTAG" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb">Image</div>
+          <div class="title">Sensory Fidget Set — Example</div>
+          <p class="desc">A bundled sensory kit: squishies, chew-safe fiddles, tactile tiles — perfect for focus & calm.</p>
+          <div class="price">From $19.99</div>
+          <a class="btn btn-primary" href="https://www.amazon.com/dp/ASIN/?tag=YOURTAG" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb">Image</div>
+          <div class="title">Aquarium Decor — Example</div>
+          <p class="desc">A whimsical castle and plants that are aquarium-safe and add hiding spots for fish.</p>
+          <div class="price">From $24.99</div>
+          <a class="btn btn-primary" href="https://www.amazon.com/dp/ASIN/?tag=YOURTAG" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        </article>
+
+      </div>
+
+      <div style="margin-top:16px;text-align:center">
+        <a class="btn btn-secondary" href="#cats">Browse All Cat Toys</a>
+        <a class="btn btn-secondary" href="#sensory" style="margin-left:8px">Browse Sensory</a>
+        <a class="btn btn-secondary" href="#fish" style="margin-left:8px">Browse Fish & Tanks</a>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:28px">
+      <h2 style="color:var(--accent)">About Cheshire Playhouse</h2>
+      <p style="max-width:760px">Step into a world where curiosity rules and playtime never ends. Inspired by the whimsical wonder of classic tales, Cheshire Playhouse is your one-stop destination for sensory adventures, purr-fect cat toys, and enchanting fish tank treasures. We curate and test products, write honest mini-reviews, and link to trusted Amazon listings so you can shop with confidence.</p>
+    </section>
+
+    <section id="disclosure" style="margin-top:22px">
+      <h3 style="color:var(--accent)">Affiliate & Review Disclosure</h3>
+      <p style="max-width:760px">Cheshire Playhouse participates in the Amazon Services LLC Associates Program — an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. We may receive a small commission when you click and purchase through our links. We only recommend products we would use ourselves or would feel comfortable giving to friends and family.</p>
+    </section>
+
+    <footer>
+      <div class="container" style="padding:0">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center">
+          <div>
+            <strong>Cheshire Playhouse</strong>
+            <div style="font-size:13px">Whiskers • Waves • Wonder</div>
+          </div>
+          <div style="font-size:13px">
+            <a href="#privacy">Privacy</a> • <a href="#tos">Terms</a> • <a href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Structured data (Organization + WebSite) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"Cheshire Playhouse",
+    "url":"https://yourdomain.com",
+    "logo":"https://yourdomain.com/assets/logo.png",
+    "sameAs":[]
+  }
+  </script>
+
+  <!-- Quick developer instructions -->
+  <!--
+    HOW TO USE THIS TEMPLATE
+    1) Replace YOURTAG in Amazon links with your Amazon Associates tag (e.g. yourtag-20).
+    2) Replace example ASINs with real product ASINs or full Amazon URLs.
+    3) Replace placeholder images with product images (host locally or use CDN).
+    4) Add site-wide Google Analytics / GA4 snippet and cookie notice for GDPR if needed.
+    5) Host on a static host (Netlify, Vercel, GitHub Pages) or simple shared hosting.
+    6) Create category pages using the same layout and update internal linking.
+    7) Add privacy policy and full affiliate disclosure pages (required by Amazon and many ad networks).
+  -->
+</body>
+</html>
